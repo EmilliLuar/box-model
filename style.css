@@ -1,0 +1,21 @@
+/* reset básico*/
+ * {
+    box-sizing: border-box; /* ativa o modelo de caixa dentro do site. consigo definir a margem , borda e espaçamento interno  */
+    margin: 0%; /* controla a margem */
+    padding: 0%;/* controla o espaçamento */
+    
+ }
+
+div {
+    background-color: palevioletred; /* muda a cor de fundo */ 
+    color: rgb(241, 241, 112);
+    width: 400px; /* controla a largura da caixa */
+    height: 300px; /* controla a altura */ 
+display: inline-block;
+    margin-bottom: 100px; /*muda a margem para baixo */
+    margin-left: 25px; /*muda a margem para esquerda */
+    border-radius: 50px; /* arredonda a borda */
+    border:solid 50px red ; /* borda dentro da caixa  */
+    padding: 20px;/* espaçamento entre borda e conteudo*/
+    text-align: center;
+} 
